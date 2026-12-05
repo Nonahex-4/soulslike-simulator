@@ -2,7 +2,7 @@
 
 Gra 2D w stylu soulslike/metroidvania inspirowana samouczkami z popularnych gier w tym klimacie. Wybierasz jedną z 9 klas, idziesz w lewo, przebijasz się przez szkielety i walczysz z Wielkim Szkieletem.
 
-**https://nonahex-4.github.io/soulslike-simulator-prototype/** – otwiera się od razu w przeglądarce, nic nie instalujesz.
+**https://nonahex-4.github.io/soulslike-simulator/** – otwiera się od razu w przeglądarce, nic nie instalujesz.
 
 <img width="622" height="306" alt="image" src="https://github.com/user-attachments/assets/d2bd41af-e1f4-438e-9552-ab04a2f41146" />
 
