@@ -22,9 +22,9 @@ Grafika rysowana na `canvas` z kolorowych kropek/cząsteczek, z możliwością p
 | # | Klasa | HP | Atak (`R`) | Specjał (`E`) | Cecha |
 |---|---|---|---|---|---|
 | 1 | **Rycerz umarłych** | 200 | Cięcie mieczem (50) | Kula ognia (30) | Klasyka – nic dodać, nic ująć |
-| 2 | **Rycerz cienia** | 200 | Uderzenie w ziemię (100), w powietrzu nurkuje w dół | Rzut nożem (50) | Szybuje, gdy trzymasz skok |
-| 3 | **Przeklęty** | 150 | Losowa broń cienia (100) | Kula cienia (30) | Klątwa zabiera 1 HP co 5 s |
-| 4 | **Półbóg** | 500 | Ogniste łańcuchy w kilku wrogów naraz (200) | Miotacz ognia (50 many) | Wielki i wytrzymały |
+| 2 | **Rycerz cienia** | 200 | Uderzenie w ziemię (100), w powietrzu nurkuje w dół | Rzut nożem (50) | Szybuje na pelerynie, gdy trzymasz skok. Czerwone oczy, maska z kolczugą, ataki w fioletowo-czerwonych barwach |
+| 3 | **Przeklęty** | 150 | Losowa broń cienia (100) | Kula cienia (30) | Klątwa zabiera 1 HP co 5 s. Spalona kolczasta zbroja, kratowy hełm, łańcuchy i wielki miecz |
+| 4 | **Półbóg** | 500 | Ogniste łańcuchy w kilku wrogów naraz (200) | Miotacz ognia (50 many) | Wielki i wytrzymały. Ognisty humanoid z lawy i błyskawic |
 | 5 | **Goblin** | 50 | Zatruty sztylet (20) | Zatruty nóż (30) | Trucizna + 20% szans na **ROZDARCIE** (x3 obrażeń) |
 | 6 | **Dziki kot** | 150 | Uderzenie w ziemię (100) | Laser z oczu (100) | Lata |
 | 7 | **Rekinolud** | 400 | Ugryzienie "CHAPS!" (100) | Rzut głazem (100) | Ma zęby. Dużo zębów |
