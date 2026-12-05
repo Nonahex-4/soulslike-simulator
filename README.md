@@ -1,14 +1,5 @@
 # ⚔️ Soulslike Simulator
 
-## ⚠️ Ostrzeżenie zdrowotne (Epilepsja fotogenna)
-
-Projekt ten zawiera szybko zmieniające się obrazy, migające światła oraz intensywne bodźce wizualne, które mogą wywołać napady padaczkowe lub inne objawy neurologiczne u osób z **epilepsją fotogenną** (nadwrażliwością na światło).
-
-**Zalecenia przed uruchomieniem:**
-* Jeśli u Ciebie lub w Twojej rodzinie występowały przypadki epilepsji, przed rozpoczęciem korzystania z aplikacji skonsultuj się z lekarzem.
-* Korzystaj z programu w dobrze oświetlonym pomieszczeniu i zachowaj bezpieczną odległość od ekranu.
-* **Natychmiast przerwij korzystanie** i skontaktuj się z lekarzem, jeśli zauważysz u siebie zawroty głowy, zaburzenia widzenia, drgania powiek lub mięśni, dezorientację bądź utratę świadomości.
-
 Gra 2D w stylu soulslike/metroidvania inspirowana samouczkami z popularnych gier w tym klimacie. Wybierasz jedną z 9 klas, idziesz w lewo, przebijasz się przez szkielety i walczysz z Wielkim Szkieletem.
 
 **https://nonahex-4.github.io/soulslike-simulator-prototype/** – otwiera się od razu w przeglądarce, nic nie instalujesz.
